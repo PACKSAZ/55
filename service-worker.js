@@ -1,16 +1,15 @@
 const CACHE_NAME = "packsaz-cache-v1";
 const urlsToCache = [
-  "./",
-  "./index.html",
-  "./main.html",
-  "./main.css",
-  "./main.js",
-  "./manifest.json",
-  "./fonts/Vazirmatn-Black.woff2",
-  "./fonts/Vazirmatn-Regular.woff2",
-  "./splash-image.png",
-  "./icon-192.png",
-  "./icon-512.png"
+  "index.html",
+  "main.html",
+  "main.css",
+  "main.js",
+  "manifest.json",
+  "fonts/Vazirmatn-Black.woff2",
+  "fonts/Vazirmatn-Regular.woff2",
+  "splash-image.png",
+  "icon-192.png",
+  "icon-512.png"
 ];
 
 self.addEventListener("install", event => {
@@ -42,3 +41,4 @@ self.addEventListener("activate", event => {
     )
   );
 });
+
